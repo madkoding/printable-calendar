@@ -13,7 +13,7 @@ export function HomePage() {
     <div className="app-root flex h-screen print:block print:h-auto">
       <Sidebar />
       <main
-        className="flex-1 bg-gradient-to-br from-gray-100 to-gray-200 overflow-hidden print:bg-white print:block print:overflow-visible print:p-0 print:m-0"
+        className="flex-1 bg-linear-to-br from-gray-100 to-gray-200 overflow-hidden print:bg-white print:block print:overflow-visible print:p-0 print:m-0"
         data-paper-w={paperW}
         data-paper-h={paperH}
       >

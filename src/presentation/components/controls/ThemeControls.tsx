@@ -27,7 +27,7 @@ function OrientationIcon({ orientation }: { orientation: 'portrait' | 'landscape
 function PaletteDot({ palette }: { palette: typeof PALETTES[number] }) {
   return (
     <span
-      className="w-4 h-4 rounded-full border border-black/10 shrink-0 shadow-sm"
+      className="w-4 h-4 rounded-full border border-black/10 shrink-0 shadow-xs"
       style={{
         background: `linear-gradient(135deg, ${palette.headerBg} 50%, ${palette.weekendBg} 50%)`,
       }}
@@ -87,7 +87,7 @@ export function ThemeControls() {
                 className={`
                   px-1 py-1 text-[11px] font-semibold rounded-md border transition-all
                   ${active
-                    ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
+                    ? 'bg-blue-600 text-white border-blue-600 shadow-xs'
                     : 'bg-white text-gray-700 border-gray-300 hover:border-blue-400 hover:text-blue-700'}
                 `}
               >
@@ -117,7 +117,7 @@ export function ThemeControls() {
                 className={`
                   flex items-center justify-center px-2 py-1.5 rounded-md border transition-all
                   ${active
-                    ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
+                    ? 'bg-blue-600 text-white border-blue-600 shadow-xs'
                     : 'bg-white text-gray-700 border-gray-300 hover:border-blue-400 hover:text-blue-700'}
                 `}
               >

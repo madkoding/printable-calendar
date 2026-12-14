@@ -28,7 +28,7 @@ export function LanguageSelector() {
               className={`
                 px-1 py-1 text-[11px] font-semibold rounded-md border transition-all
                 ${active
-                  ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
+                  ? 'bg-blue-600 text-white border-blue-600 shadow-xs'
                   : 'bg-white text-gray-700 border-gray-300 hover:border-blue-400 hover:text-blue-700'}
               `}
             >

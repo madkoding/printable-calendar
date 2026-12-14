@@ -10,7 +10,7 @@ function toDate(m: { month: number; year: number }) {
   return new Date(m.year, m.month, 1)
 }
 
-const pickerClass = '!w-full !text-xs !rounded-md !border !border-gray-200 !px-2 !py-1.5 !bg-white !text-gray-900 !cursor-pointer hover:!border-gray-400 !transition-colors'
+const pickerClass = 'w-full! text-xs! rounded-md! border! border-gray-200! px-2! py-1.5! bg-white! text-gray-900! cursor-pointer! hover:border-gray-400! transition-colors!'
 
 export function RangeSelector() {
   const { t } = useTranslation()
