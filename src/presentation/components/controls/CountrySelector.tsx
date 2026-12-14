@@ -21,10 +21,10 @@ export function CountrySelector() {
               title={t(c.nameKey)}
               className={`
                 flex items-center justify-center rounded-md border transition-all
-                ${active ? 'bg-blue-600 border-blue-600 shadow-sm' : 'bg-white border-gray-300 hover:border-blue-400'}
+                ${active ? 'bg-blue-600 border-blue-600 shadow-xs' : 'bg-white border-gray-300 hover:border-blue-400'}
             `}
             >
-              <span className={`text-base ${active ? 'grayscale-0' : 'grayscale-[30%] hover:grayscale-0'}`}>{c.flag}</span>
+              <span className={`text-base ${active ? 'grayscale-0' : 'grayscale-30 hover:grayscale-0'}`}>{c.flag}</span>
             </button>
           )
         })}

@@ -102,7 +102,7 @@ function CalendarRow({ calendar }: { calendar: ImportedCalendar }) {
           onClick={() => toggleCalendar(calendar.id)}
           className={`relative inline-flex h-4 w-7 shrink-0 rounded-full border-2 border-transparent transition-colors ${calendar.enabled ? 'bg-blue-600' : 'bg-gray-200'}`}
         >
-          <span className={`inline-block h-3 w-3 rounded-full bg-white shadow transform transition-transform ${calendar.enabled ? 'translate-x-3' : 'translate-x-0'}`} />
+          <span className={`inline-block h-3 w-3 rounded-full bg-white shadow-sm transform transition-transform ${calendar.enabled ? 'translate-x-3' : 'translate-x-0'}`} />
         </button>
         <button
           type="button"
@@ -119,7 +119,7 @@ function CalendarRow({ calendar }: { calendar: ImportedCalendar }) {
           {titles.map((title) => {
             const hidden = calendar.hiddenTitles.includes(title)
             return (
-              <div key={title} className="group flex items-center justify-between gap-2 px-1 py-0.5 rounded hover:bg-gray-100">
+              <div key={title} className="group flex items-center justify-between gap-2 px-1 py-0.5 rounded-sm hover:bg-gray-100">
                 <span className={`text-[11px] truncate ${hidden ? 'line-through text-gray-300' : 'text-gray-600'}`}>{title}</span>
                 <button
                   type="button"
@@ -203,7 +203,7 @@ export function ImportedCalendarsSection() {
               onClick={() => setShowRecurringEvents(!showRecurringEvents)}
               className={`relative inline-flex h-4 w-7 shrink-0 rounded-full border-2 border-transparent transition-colors ${showRecurringEvents ? 'bg-blue-600' : 'bg-gray-200'}`}
             >
-              <span className={`inline-block h-3 w-3 rounded-full bg-white shadow transform transition-transform ${showRecurringEvents ? 'translate-x-3' : 'translate-x-0'}`} />
+              <span className={`inline-block h-3 w-3 rounded-full bg-white shadow-sm transform transition-transform ${showRecurringEvents ? 'translate-x-3' : 'translate-x-0'}`} />
             </button>
           </label>
         )}
@@ -228,14 +228,14 @@ export function ImportedCalendarsSection() {
               <button
                 type="button"
                 onClick={() => setMode('file')}
-                className={`flex-1 text-[10px] font-semibold uppercase tracking-wider py-1 rounded transition-colors ${mode === 'file' ? 'bg-blue-600 text-white' : 'bg-white text-gray-500 border border-gray-200'}`}
+                className={`flex-1 text-[10px] font-semibold uppercase tracking-wider py-1 rounded-sm transition-colors ${mode === 'file' ? 'bg-blue-600 text-white' : 'bg-white text-gray-500 border border-gray-200'}`}
               >
                 {t('importedCalendars.mode_file')}
               </button>
               <button
                 type="button"
                 onClick={() => setMode('url')}
-                className={`flex-1 text-[10px] font-semibold uppercase tracking-wider py-1 rounded transition-colors ${mode === 'url' ? 'bg-blue-600 text-white' : 'bg-white text-gray-500 border border-gray-200'}`}
+                className={`flex-1 text-[10px] font-semibold uppercase tracking-wider py-1 rounded-sm transition-colors ${mode === 'url' ? 'bg-blue-600 text-white' : 'bg-white text-gray-500 border border-gray-200'}`}
               >
                 {t('importedCalendars.mode_url')}
               </button>
@@ -261,7 +261,7 @@ export function ImportedCalendarsSection() {
                   onChange={(e) => setUrl(e.target.value)}
                   placeholder={t('importedCalendars.url_placeholder')}
                   disabled={busy}
-                  className="flex-1 min-w-0 text-xs rounded-md border border-gray-200 px-2 py-1 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
+                  className="flex-1 min-w-0 text-xs rounded-md border border-gray-200 px-2 py-1 focus:outline-hidden focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500"
                 />
                 <Button
                   type="button"
